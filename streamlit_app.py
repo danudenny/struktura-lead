@@ -5,7 +5,6 @@ import time
 from datetime import datetime
 from typing import List
 
-import openpyxl
 import pandas as pd
 import resend
 import streamlit as st
